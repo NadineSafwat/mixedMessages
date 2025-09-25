@@ -1,3 +1,4 @@
+// List og subjects
 const subjects = [
   'The lonely gnome',
   'A flock of pigeons in tiny hats',
@@ -16,6 +17,7 @@ const subjects = [
   'A particularly grumpy garden flamingo',
 ];
 
+// List of actions
 const actions = [
   'unexpectedly discovered',
   'is secretly planning',
@@ -34,6 +36,7 @@ const actions = [
   'loudly questioned the existence of',
 ];
 
+// List of objects
 const objects = [
   'the secret of perpetual motion.',
   'a single, forgotten french fry.',
@@ -53,7 +56,9 @@ const objects = [
 ];
 
 
-let randomSubject = Math.floor(Math.random() * 15);
-let randomAction = Math.floor(Math.random() * 15);
-let randomObject = Math.floor(Math.random() * 15);
-console.log(subjects[randomSubject] + " " + actions[randomAction] + " " + objects[randomObject]);
+// A function that generate a random number
+function ranNum(num) {
+  return Math.floor(Math.random() * num);
+};
+
+console.log(subjects[ranNum(subjects.length)] + " " + actions[ranNum(actions.length)] + " " + objects[ranNum(objects.length)]);
