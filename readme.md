@@ -1,1 +1,1 @@
-Place Holder readme file to be updated later
+Short script that prints random messages to the screen, the sentence is randomized by constructing the sentence from three different parts subject, action and object from three lists with 15 options each.
